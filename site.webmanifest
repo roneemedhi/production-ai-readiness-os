@@ -1,0 +1,16 @@
+{
+ "name": "Production AI Readiness OS",
+ "short_name": "Production AI Readiness ",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#E3EEF9",
+ "theme_color": "#E3EEF9",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
