@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Production AI Readiness OS, Ship AI features that survive production</title>
@@ -10,7 +10,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="manifest" href="site.webmanifest"><meta name="theme-color" content="#E3EEF9"><link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/archetype.css">
 <script src="https://auth.productbyronee.me/admin-check.js" defer></script>
 </head>
-<body class="arch-mission">
+<body class="arch-mission" v2-production-ai-readiness-os">
 <a class="skip-link" href="#dashboard">Skip to dashboard</a>
 <div id="offline-banner" class="offline-banner" role="status" hidden>You are offline. The dashboard keeps working with your on-device data.</div>
 <div id="app-error" class="app-error" role="alert" hidden></div>
@@ -26,14 +26,7 @@
 <span class="badge" id="admin-badge" hidden>Admin</span>
 </div></div></header>
 <main class="wrap">
-<section class="hero">
-<div><p class="eyebrow">Free AI dashboard · No sign-up · On-device</p>
-<h1>Ship AI features that survive production</h1><p class="lede">Demos work, production fails on evals, guardrails, cost and observability. Score readiness across nine production concepts, get a remediation roadmap.</p>
-<p class="muted">For Product and engineering leaders. Inputs: Evals maturity, Guardrails, Observability, AI gateway and routing, Cost control, Agent harness.</p>
-<div class="actions"><a class="btn primary" href="#dashboard">Open dashboard</a><a class="btn" href="#atlas">Explore 710 AI terms</a></div>
-<div id="chips" aria-label="Contextual AI concepts" style="margin-top:14px"></div></div>
-<div class="heroart" aria-hidden="true"><canvas id="hero-canvas"></canvas><div class="score"><span data-i18n="verdict">Verdict</span><b id="score">–</b><span id="verdict">Loading</span></div></div>
-</section>
+<div class="v2-banner" aria-hidden="true">MISSION CONTROL · TELEMETRY LIVE</div>
 <section class="stage" aria-label="Mission control"><div class="stage-head"><h2>Mission control</h2><p class="muted">Readiness radar with live gates. A gate under 60 holds the launch.</p></div><div class="stage-body" id="stage-body"><p class="muted">Loading interactive stage…</p></div></section>
 <section id="dashboard" class="grid" aria-label="Dashboard">
 <div class="card span4"><h2>Your inputs</h2><div id="fields"></div>
@@ -53,6 +46,14 @@
 <select id="atlas-cat" aria-label="Category filter"></select>
 <button class="btn" id="prev" type="button">Previous</button><button class="btn" id="next" type="button">Next</button></div>
 <p id="atlas-count" class="muted" role="status"></p><div class="termgrid" id="terms"></div>
+</section>
+<section class="hero">
+<div><p class="eyebrow">Free AI dashboard · No sign-up · On-device</p>
+<h1>Ship AI features that survive production</h1><p class="lede">Demos work, production fails on evals, guardrails, cost and observability. Score readiness across nine production concepts, get a remediation roadmap.</p>
+<p class="muted">For Product and engineering leaders. Inputs: Evals maturity, Guardrails, Observability, AI gateway and routing, Cost control, Agent harness.</p>
+<div class="actions"><a class="btn primary" href="#dashboard">Open dashboard</a><a class="btn" href="#atlas">Explore 710 AI terms</a></div>
+<div id="chips" aria-label="Contextual AI concepts" style="margin-top:14px"></div></div>
+<div class="heroart" aria-hidden="true"><canvas id="hero-canvas"></canvas><div class="score"><span data-i18n="verdict">Verdict</span><b id="score">–</b><span id="verdict">Loading</span></div></div>
 </section>
 <section id="about" class="grid"><div class="card span6"><h2>Who it helps</h2><p>Product and engineering leaders. Demos work, production fails on evals, guardrails, cost and observability.</p><p class="muted">Competitors and alternatives: LLM observability platforms, eval tools. Gap this fills: One readiness verdict across the whole production stack.</p></div>
 <div class="card span6"><h2>Honest limits</h2><p>Free planning tool, not professional advice. Scores are decision aids from your inputs, verify important decisions with real data, evals and qualified experts. No payments in this app, premium help is enquiry-only.</p></div></section>
