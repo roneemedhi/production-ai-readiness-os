@@ -2,8 +2,8 @@
 
 Ship AI features that survive production.
 
-## Live Production App
-https://aireadiness.productbyronee.me/
+🚀 **Live Interactive Demo:** [Launch App](https://aireadiness.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Who it helps
 Product and engineering leaders. Demos work, production fails on evals, guardrails, cost and observability.
