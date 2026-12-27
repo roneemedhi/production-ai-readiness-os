@@ -38,7 +38,7 @@ Architecture, threat model, SLOs, runbook and an honest concept-by-concept map l
 
 ## Design
 
-Bespoke design system: mission-control telemetry wall, left status rail, radar and gates. Distinct first-viewport silhouette and page architecture, purposeful motion with reduced-motion support, dark and light themes, English, Hindi and Spanish.
+Calm readiness queue desk with a left verdict rail, dimension work items, blocker and pilot-ready status chips, and explicit gate rules. Warm sage on cream, responsive phone, tablet and desktop layouts, dark and light themes, reduced-motion support, English, Hindi and Spanish.
 
 ## Contributing
 
