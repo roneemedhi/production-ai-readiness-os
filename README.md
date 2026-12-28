@@ -7,6 +7,8 @@ Most AI features fail after the demo, on evals, guardrails, cost, observability 
 🚀 **Live Interactive Demo:** [Launch App](https://aireadiness.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
+If this helps your work, a star helps other builders find it.
+
 ![Production AI Readiness OS showing Ship AI features that survive production, verdict 46, not launch ready, and the readiness queue](docs/preview-desktop.jpg)
 
 ## Who it is for
