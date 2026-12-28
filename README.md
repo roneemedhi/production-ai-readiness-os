@@ -1,49 +1,52 @@
 # Production AI Readiness OS
 
-Assess production AI readiness across evals, guardrails, observability, security and rollout controls.
+> A demo passing is not the same as a system surviving production.
 
-**Live Interactive Demo:** [Launch App](https://aireadiness.productbyronee.me)
+Most AI features fail after the demo, on evals, guardrails, cost, observability or rollout controls nobody owned. This gives product and engineering leaders one readiness verdict across that stack, with the gaps named rather than averaged away.
 
-**Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://aireadiness.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-![Production AI Readiness OS preview](docs/preview.svg)
+![Production AI Readiness OS showing Ship AI features that survive production, verdict 46, not launch ready, and the readiness queue](docs/preview-desktop.jpg)
 
-## Overview
+## Who it is for
 
-Ship AI features that survive production.
+Product and engineering leaders preparing an AI feature for real traffic.
 
-Product and engineering leaders. Demos work, production fails on evals, guardrails, cost and observability.
+## What it does
 
-## Key Capabilities
+- Readiness verdict with gate rules, under 50 is a blocker, 75 and above is production ready.
+- Readiness queue, each dimension is a work item with a status, blocker, improve or pilot ready.
+- Live inputs for evals, guardrails, observability, gateway and inference economics, saved on your device.
+- Recommendations and report export, so each gap becomes an owner and a next step.
+- AI Concept Atlas, 710 terms, for the plain-English definition behind each gate.
 
-- Dashboard with live inputs, score, KPI cards, chart, detail table, recommendations, saved on-device state and report export.
-- Searchable AI Concept Atlas with 710 AI terms across 12 categories, plain-English definition, why it matters, example, risk and related terms.
-- Contextual concept chips, English, Hindi and Spanish UI switcher, dark and light mode, reduced-motion support, responsive mobile-first layout.
-- Free to use, no sign-up, no payments. Premium help is enquiry-only via the portfolio.
+## What to try first
 
-## Tech Stack
+1. Score your current evals, guardrails, observability, security and rollout controls.
+2. Read the lowest-scoring gate first. That is usually the launch risk, not the average.
+3. Export the report and turn each gap into an owner and a next step.
 
-- JavaScript, HTML and CSS, static site with no backend and no database.
-- State saves on the device only. No secrets are stored in this repository.
+## Status
 
-## Quickstart
+Free to use, no sign-up, no payments. Premium help is enquiry only via [productbyronee.me](https://productbyronee.me).
 
-Open `index.html` through any static server, for example `python3 -m http.server 8000`, then visit http://localhost:8000.
+## Run locally
 
-Run the tests with `npm test`.
+```bash
+python3 -m http.server 8000
+# visit http://localhost:8000
+npm test
+```
 
-## Engineering
+## Tech stack
 
-Architecture, threat model, SLOs, runbook and an honest concept-by-concept map live in [ENGINEERING.md](ENGINEERING.md).
-
-## Design
-
-Calm readiness queue desk with a left verdict rail, dimension work items, blocker and pilot-ready status chips, and explicit gate rules. Warm sage on cream, responsive phone, tablet and desktop layouts, dark and light themes, reduced-motion support, English, Hindi and Spanish.
+JavaScript, HTML and CSS, static site with no backend and no database. State saves on your device only. Searchable AI Concept Atlas, 710 terms across 12 categories, verified in source. English, Hindi and Spanish, dark and light, reduced-motion support.
 
 ## Contributing
 
-Issues and pull requests are welcome. Please keep changes focused and describe how you tested them.
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first, keep changes focused, and describe how you tested them. Never commit secrets, API keys or personal information.
 
 ## Licence
 
-MIT
+MIT, see [LICENSE](LICENSE).
