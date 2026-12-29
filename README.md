@@ -11,6 +11,8 @@ If this helps your work, a star helps other builders find it.
 
 ![Production AI Readiness OS showing Ship AI features that survive production, verdict 46, not launch ready, and the readiness queue](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 Product and engineering leaders preparing an AI feature for real traffic.
