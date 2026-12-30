@@ -34,12 +34,22 @@ test("health, robots, sitemap, manifest, security.txt are valid", () => {
 
 test("index has accessibility and resilience hooks, no inline scripts", () => {
   const html = read("index.html");
-  for (const s of ['lang="en"', "skip-link", 'aria-live="polite"', 'id="app-error"', 'id="offline-banner"',
-                   "<noscript>", 'rel="manifest"', "https://auth.productbyronee.me/admin-check.js"])
+  // Current hooks: skip-link to the main landmark, polite status regions,
+  // and the hidden offline banner wired in src/redesign.js.
+  for (const s of ['lang="en"', 'class="skip-link" href="#main-content"',
+                   '<main class="wrap" id="main-content"', 'role="status"',
+                   'id="offline"', 'aria-label="Main"',
+                   'rel="manifest"', "https://auth.productbyronee.me/admin-check.js"])
     assert.ok(html.includes(s), "missing " + s);
+  assert.ok(html.indexOf('class="skip-link"') < html.indexOf("<header"),
+    "skip-link must be the first focusable element, before the header");
   assert.ok(!/<script(?![^>]*src=)/.test(html), "inline script would break CSP");
-  const css = read("src/styles.css");
-  assert.ok(css.includes(":focus-visible") && css.includes("prefers-reduced-motion"));
+  const css = read("src/redesign.css");
+  assert.ok(css.includes(".skip-link{") && css.includes("clip-path:inset(50%)"),
+    "skip-link is visually hidden until focus");
+  assert.ok(css.includes(".skip-link:focus{") && css.includes("clip-path:none"),
+    "skip-link becomes visible on keyboard focus");
+  assert.ok(css.includes("prefers-reduced-motion"));
 });
 
 test("sanitisation whitelists keys, clamps numbers, rejects bad selects", () => {
