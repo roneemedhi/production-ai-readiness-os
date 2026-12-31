@@ -1,6 +1,7 @@
 import { compute, clamp, clampExplain, sanitise, DIMENSIONS } from "./logic.js";
 
 const CFG = {
+  "mode": "queue",
   name: "Production AI Readiness OS",
   fields: [
     ["evals", "Evals maturity", 45],
