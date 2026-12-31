@@ -21,7 +21,8 @@ Product and engineering leaders preparing an AI feature for real traffic.
 
 - Readiness verdict with gate rules, under 50 is a blocker, 75 and above is production ready.
 - Readiness queue, each dimension is a work item with a status, blocker, improve or pilot ready.
-- Live inputs for evals, guardrails, observability, gateway and inference economics, saved on your device.
+- Live inputs for evals, guardrails, observability, gateway and inference economics, saved on your device. Sliders or typed scores, clamped to 0 to 100 with a plain-English explanation when a number is adjusted. The pre-filled scores are fictional demo scores.
+- Light and dark themes that follow your system preference. No interactive 3D, because the six readiness dimensions are clearer as the queue, score bars and detail table than as a spatial orbit.
 - Recommendations and report export, so each gap becomes an owner and a next step.
 - AI Concept Atlas, 710 terms, for the plain-English definition behind each gate.
 
